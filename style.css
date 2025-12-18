@@ -1,0 +1,123 @@
+body{
+    margin: 0;
+    padding: 0;
+    background-image: url(resources/bg-guess-the-word.jpg);
+    background-size: cover;
+    background-position: center;   
+    background-repeat: no-repeat; 
+    height: 100vh; 
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-family: "Poppins", sans-serif;
+}
+.container{
+    width: 28%;
+    background-color: rgb(29, 26, 65);
+    margin-top: -60px;
+    border-radius: 10px;
+    padding: 5px 20px 10px 20px;
+}
+.top_div{
+    margin-bottom: 25px;
+}
+.top_div p{
+    text-align: center;
+    font-size: 20px;
+    background: linear-gradient(90deg, #8000ff, #cb96ee);
+    background-clip: text;
+    -webkit-background-clip: text; 
+    color: transparent;
+    -webkit-text-fill-color: transparent; 
+    font-weight: 600;
+}
+.display_div{
+    width: 90%;
+    height: 50px;
+    background-color: rgb(66, 68, 99);
+    margin: auto;
+    border-radius: 5px;
+    padding: 10px 5px 5px 10px;
+}
+.display_div p{
+    font-size: 30px;
+    text-align: center;
+    margin: 0;
+    letter-spacing: 15px;
+}
+.results_div{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    margin-top: 30px;
+    margin-bottom: 40px;
+}
+.results_div span{
+    font-weight: bold;
+    font-family: monospace;
+    font-size: 15px;
+}
+.input_div{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+.input_div input{
+    width: 80%;
+    height: 45px;
+    font-size: 25px;
+    background-color:  rgb(29, 26, 65);
+    border-radius: 5px;
+    border-color:gray;
+    color: white;
+    padding: 5px 30px 5px 30px;
+}
+.buttons_div{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    margin-top: 20px;
+    gap:10px;
+}
+
+.buttons_div button{
+    margin-top: 10px;
+    margin-bottom: 15px;
+    padding: 10px 40px;
+    font-size: 18px;
+    color: white;
+    background: linear-gradient(145deg, #b84bb8, #8b2f8b);
+    border: none;
+    border-radius: 8px;
+    font-weight: 500;
+    box-shadow: 0 4px 0 #5a1d5a, 0 6px 15px rgba(0,0,0,0.3);
+    cursor: pointer;
+    transition: all 0.08s ease-in-out;
+}
+#start{
+    padding: 10px 40px;
+    font-size: 22;
+}
+
+.buttons_div button:hover{
+    background: linear-gradient(145deg, #c85cc8, #a13fa1);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 0 #5a1d5a, 0 8px 20px rgba(0,0,0,0.35);
+}
+
+.buttons_div button:active{
+    transform: translateY(4px);
+    box-shadow: 0 2px 0 #5a1d5a, 0 2px 10px rgba(0,0,0,0.25);
+    background: linear-gradient(145deg, #a13fa1, #7d297d);
+}
+.byygm{
+    color: rgb(229, 165, 235);
+    position: fixed;
+    bottom: 20px;
+    right: 55px;
+    font-size: 36px;
+    font-family:"Allura", cursive;
+    font-weight: bold;
+}
